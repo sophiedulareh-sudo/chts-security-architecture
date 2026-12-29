@@ -24,7 +24,7 @@
 ## 1. End-to-End Zero-Trust Architecture Overview / 零信任整体架构
 
 ```mermaid
-flowchart LR
+flowchart TD
     U1["User Device A<br/>24-Word Cold Identity<br/>Local TRON Private Key"] -->|"Signal X3DH + Double Ratchet<br/>Ciphertext + HMAC Dispute Seal"| R["CHTS Relay & Trust Layer<br/>Zero Readable Chat Plaintext<br/>Zero User Deposit Pool<br/>Zero Private Keys"]
     R -->|"Ciphertext Relay + Snapshot Hash"| U2["User Device B<br/>Local Key Shredding<br/>Safety Number Verification"]
     U1 -. "Self-Custody Mainnet Sign (Live)<br/>2-of-3 Smart Contract (Final Audit)" .-> CHAIN["TRON Mainnet (TRC20-USDT / TRX)<br/>Platform Never Holds Custodial Pool"]
